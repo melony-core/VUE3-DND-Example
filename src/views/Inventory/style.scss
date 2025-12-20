@@ -1,0 +1,19 @@
+.inventory {
+    position: fixed;
+    width: 100%; height: 100%;
+    top: 0; left: 0;
+
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+    .inventory-container {
+        position: relative;
+        width: 30vh;
+        height: fit-content;
+
+        display: flex;
+        gap: 1vh;
+        flex-wrap: wrap;
+    }
+}
