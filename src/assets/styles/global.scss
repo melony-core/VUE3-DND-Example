@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-drag: none;
+  color: #fff;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+html,
+body {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+  background: #FFF;
+
+  -webkit-font-smoothing: antialiased;
+  font-smooth: auto;
+  text-rendering: optimizeLegibility;
+}
