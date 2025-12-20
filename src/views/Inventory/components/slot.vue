@@ -48,11 +48,13 @@
 
         &.dragging {
             position: fixed;
+
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
 
             pointer-events: none;
+            z-index: 3000;
         }
 
         &.isSlotDrag {

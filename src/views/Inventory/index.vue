@@ -69,7 +69,7 @@
 <template>
     <div class="inventory" @mousemove="onMouseMove" @mouseup="onMouseUp">
         <Slot 
-            :style="`left:${cursorPosition.x}px;top:${cursorPosition.y}px;z-index: 3000;`"
+            :style="`left:${cursorPosition.x}px;top:${cursorPosition.y}px;`"
             v-if="draggableItem != null"
             :item="getItemSlot(draggableItem.startSlot)" 
             :isDraggable="true"
